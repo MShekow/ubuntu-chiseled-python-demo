@@ -18,7 +18,7 @@ RUN rm .venv/bin/python && ln -s /usr/bin/python3 .venv/bin/python
 
 # Whenever a new build of the ghcr.io/mshekow/python:3.14-chiseled image is available, a tool like Renovate Bot
 # can update the sha256 digest
-FROM ghcr.io/mshekow/python:3.14-chiseled@sha256:3ea503b05f9a201c0b62bbda370a2b027af2ce178e10b8a3ca85392907e28917 AS final
+FROM ghcr.io/mshekow/python:3.14-chiseled@sha256:23d04eaf341c80e6e8048b56e6a30abadfc146a8fd37da8b7fa8090281d0c152 AS final
 ARG VIRTUAL_ENV
 WORKDIR /app
 ENV PATH="$VIRTUAL_ENV/bin:$PATH"
